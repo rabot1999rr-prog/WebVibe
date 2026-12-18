@@ -1,282 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WebVibe — разработка сайтов под ключ | от 7 000 ₽</title>
-  <meta name="description" content="Студия WebVibe: лендинги, сайты-визитки, интернет-магазины под ключ. Разовая оплата от 7 000 ₽ — без ежемесячной абонентской платы.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6EDB'/%3E%3Cpath d='M8 11l3.4 10L16 12l4.6 9L24 11' stroke='%23090A0D' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090A0D">
+  <title>WebVibe — создание сайтов для бизнеса под ключ</title>
+  <meta name="description" content="Создаю быстрые сайты под ключ с онлайн-записью, калькуляторами и админ-панелями. От 5 000 ₽ без ежемесячной абонентской платы.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23090a0d'/%3E%3Cpath d='m6 13 7 23 7-19 7 19 7-23' stroke='white' stroke-width='4' fill='none'/%3E%3Ccircle cx='39' cy='34' r='3' fill='%23367dff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
-
-<header class="header" id="header">
-  <div class="container header__inner">
-    <a href="#hero" class="logo">Web<span>Vibe</span></a>
-    <nav class="nav" id="nav" aria-label="Основная навигация">
-      <a href="#services">Что я делаю</a>
-      <a href="#pricing">Цены</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact" class="btn btn--accent btn--sm nav__cta">Написать</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<main>
-  <!-- Hero -->
-  <section class="hero" id="hero">
-    <div class="container hero__inner">
-      <div class="hero__content">
-        <p class="hero__badge reveal">Студия разработки WebVibe</p>
-        <h1 class="hero__title reveal">Современные сайты <em>по честной цене</em></h1>
-        <p class="hero__text reveal">Делаю сайты, которые привлекают клиентов и продвигают ваш бизнес. Лендинги, визитки, многостраничники и магазины под ключ. Разовая оплата — никакой абонентской платы.</p>
-        <div class="hero__actions reveal">
-          <a class="btn btn--accent" href="https://wa.me/79841231268" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-1.3-.9.5c-.9-.4-1.6-1.1-2-2l.5-.9-1.3-1.8L9 9.5z" fill="currentColor" stroke="none"/></svg>
-            Обсудить в WhatsApp
-          </a>
-          <a class="btn btn--ghost" href="#pricing">Смотреть цены</a>
-        </div>
-        <ul class="hero__stats reveal">
-          <li><strong>от 7 000 ₽</strong><span>разовая стоимость</span></li>
-          <li><strong>1–2 дня</strong><span>минимальный срок</span></li>
-          <li><strong>0 ₽</strong><span>абонентская плата</span></li>
-        </ul>
-      </div>
-
-      <div class="hero__visual reveal" aria-hidden="true">
-        <div class="hero__glow"></div>
-        <div class="tilt">
-          <div class="mock">
-            <div class="mock__bar"><span></span><span></span><span></span><i class="mock__url"></i></div>
-            <div class="mock__body">
-              <div class="mock__nav"><b></b><i></i><i></i><i></i></div>
-              <div class="mock__hero">
-                <div class="mock__h1"></div>
-                <div class="mock__p"></div>
-                <div class="mock__cta"></div>
-              </div>
-              <div class="mock__cards"><div></div><div></div><div></div></div>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M3.7 17.1A9.65 9.65 0 1 1 7 20.4L2 21.8Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.85"/>
+      <path fill="currentColor" d="M8.7 6.7c-.55 0-1.7 1.1-1.7 2.6 0 2.8 4.3 7.8 8.1 7.8 1.35 0 2.65-1.1 2.65-2.26 0-.41-.22-.53-.45-.66l-2.33-1.1c-.35-.16-.56-.1-.79.21l-.87 1.07c-.13.18-.36.17-.63.04a8.28 8.28 0 0 1-3.25-2.92c-.15-.22-.09-.43.09-.61l.62-.78c.21-.3.22-.51.1-.82l-.88-2.22c-.13-.28-.34-.35-.66-.35Z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="#heroZoomWrapper" aria-label="WebVibe, в начало">WebVibe<span>.</span></a>
+      <nav id="navigation" aria-label="Основная навигация">
+        <a href="#heroZoomWrapper">Что я делаю</a>
+        <a href="#types">Типы сайтов</a>
+        <a href="#prices">Цены</a>
+        <a href="#faq">Частые вопросы</a>
+      </nav>
+      <a class="button primary top-contact" data-wa href="https://wa.me/79841231268" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>Написать в WhatsApp</span></a>
+      <button class="toggle" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false"><i data-lucide="menu"></i><i data-lucide="x"></i></button>
+    </div>
+  </header>
+  <main>
+    <section id="heroZoomWrapper" aria-labelledby="title">
+      <div class="hero">
+        <div class="grid-light"></div>
+        <div class="wrap hero-content">
+          <div class="intro">
+            <div class="eyebrow">Веб-студия</div>
+            <h1 id="title">WebVibe<span>.</span></h1>
+            <p>Создаю быстрые сайты для бизнеса под&nbsp;ключ с&nbsp;онлайн-записью, калькуляторами стоимости и&nbsp;админ-панелями — без&nbsp;ежемесячной абонентской платы</p>
+            <div class="actions">
+              <a class="button primary" href="https://wa.me/79841231268" data-wa target="_blank" rel="noopener">Обсудить проект<i data-lucide="arrow-up-right"></i></a>
+              <a class="button secondary" href="#prices">Смотреть тарифы<i data-lucide="arrow-down"></i></a>
             </div>
           </div>
-          <div class="chip chip--a">✓ Под ключ</div>
-          <div class="chip chip--b">0 ₽ — без подписки</div>
-          <div class="cube-wrap"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="showcase">
+            <div id="stage" role="img" aria-label="Изогнутый монитор с анимированным кодом"></div>
+            <div class="switcher" role="group" aria-label="Выбрать 3D-модель">
+              <button aria-pressed="true"><i data-lucide="monitor"></i>Монитор</button>
+              <button aria-pressed="false"><i data-lucide="code-xml"></i>Код</button>
+              <button aria-pressed="false"><i data-lucide="box"></i>Ядро</button>
+            </div>
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="track"><div>лендинги<b>✳</b>онлайн-запись<b>✳</b>калькуляторы услуг<b>✳</b>админ-панели<b>✳</b>интернет-витрины<b>✳</b>без абонентской платы<b>✳</b></div></div>
         </div>
       </div>
+    </section>
+    <div class="details">
+    <section class="wrap block" id="types">
+      <h2>Какие типы сайтов делаю<span>.</span></h2>
+      <div class="cards services">
+        <article><div class="meta"><i data-lucide="panels-top-left"></i>01</div><h3>Лендинги под услуги</h3><p>Продающие одностраничные сайты с понятным прайсом и быстрой заявкой сразу в WhatsApp.</p></article>
+        <article><div class="meta"><i data-lucide="calendar-check"></i>02</div><h3>Сайты с онлайн-записью и админкой</h3><p>Выбор услуги, мастера/зала и свободного времени + простая панель управления для владельца.</p></article>
+        <article><div class="meta"><i data-lucide="calculator"></i>03</div><h3>Сайты с калькулятором цены</h3><p>Клиент сам рассчитывает стоимость по метражу, кузову или объёму и отправляет готовый расчёт.</p></article>
+        <article><div class="meta"><i data-lucide="shopping-bag"></i>04</div><h3>Онлайн-витрины и доставка</h3><p>Меню или каталог товаров с корзиной и мгновенным заказом без комиссий агрегаторов.</p></article>
+        <article><div class="meta"><i data-lucide="contact"></i>05</div><h3>Сайты-визитки</h3><p>Компактная и солидная презентация компании или специалиста с контактами и отзывами.</p></article>
+        <article><div class="meta"><i data-lucide="refresh-cw"></i>06</div><h3>Обновление старых сайтов</h3><p>Перенос устаревших страниц на быстрый современный дизайн с идеальной адаптацией под смартфоны.</p></article>
+      </div>
+    </section>
+    <section class="wrap block" id="prices">
+      <h2>Стоимость и условия<span>.</span></h2>
+      <div class="cards plans">
+        <article>
+          <h3>Старт</h3><div class="price">5 000 ₽ <small>разово</small></div>
+          <ul><li>Лендинг или сайт-визитка под ключ</li><li>Адаптация под телефоны</li><li>Прайс и формы заявок в WhatsApp</li><li>Публикация в сети</li></ul>
+          <a class="button secondary" href="https://wa.me/79841231268" data-wa="Старт" target="_blank" rel="noopener">Выбрать «Старт»<i data-lucide="arrow-up-right"></i></a>
+        </article>
+        <article class="popular">
+          <h3>Бизнес <small>Популярный</small></h3><div class="price">7 000 ₽ <small>разово</small></div>
+          <ul><li>Сайт с интерактивным калькулятором цены или онлайн-витрина / меню</li><li>Корзина для товаров и блюд</li><li>Отправка расчёта или заказа в мессенджер</li></ul>
+          <a class="button primary" href="https://wa.me/79841231268" data-wa="Бизнес" target="_blank" rel="noopener">Выбрать «Бизнес»<i data-lucide="arrow-up-right"></i></a>
+        </article>
+        <article>
+          <h3>Про</h3><div class="price">10 000 ₽ <small>разово</small></div>
+          <ul><li>Полноценная система онлайн-записи по свободным слотам</li><li>Защита от двойных броней</li><li>Защищённая админ-панель для управления заявками и ценами</li></ul>
+          <a class="button secondary" href="https://wa.me/79841231268" data-wa="Про" target="_blank" rel="noopener">Выбрать «Про»<i data-lucide="arrow-up-right"></i></a>
+        </article>
+      </div>
+      <div class="hosting"><i data-lucide="cloud"></i><div><h3>0 ₽ в месяц за хостинг</h3><p>Сайт работает на надёжном облачном сервере с бесплатным SSL-сертификатом (https://) и остаётся полностью вашим.</p></div></div>
+    </section>
+    <section class="wrap block" id="faq">
+      <h2>Частые вопросы<span>.</span></h2>
+      <div class="questions">
+        <article><h3><button>Нужно ли платить каждый месяц за сайт?</button></h3><div><p>Нет, оплата один раз за разработку, хостинг бесплатный.</p></div></article>
+        <article><h3><button>Сколько времени занимает запуск сайта?</button></h3><div><p>От 1 до 3 дней в зависимости от сложности.</p></div></article>
+        <article><h3><button>Смогу ли я сам менять цены и видеть заявки?</button></h3><div><p>Да, подключается простая админ-панель под паролем, удобная прямо с телефона.</p></div></article>
+        <article><h3><button>Можно ли подключить свой красивый домен .ru?</button></h3><div><p>Да, помогу оформить домен на ваше имя за ~250 ₽/год и привязать к сайту.</p></div></article>
+        <article><h3><button>Что нужно от меня для старта?</button></h3><div><p>Только название компании, список услуг/цен и фото, если есть — остальное соберу сам.</p></div></article>
+        <article><h3><button>Можно ли сначала посмотреть набросок?</button></h3><div><p>Да, бесплатно соберу первый экран с вашим названием, чтобы вы оценили дизайн вживую до оплаты.</p></div></article>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div><h2>Обсудить проект<span>.</span></h2>
+          <a class="button primary" href="https://wa.me/79841231268" data-wa target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Написать в WhatsApp</a>
+        </div>
+        <form id="brief">
+          <h3>Быстрая заявка</h3>
+          <label>Имя<input name="client" placeholder="Ваше имя" autocomplete="given-name" required maxlength="60" pattern=".*\S.*"></label>
+          <label>Сфера бизнеса<input name="business" placeholder="Чем вы занимаетесь?" required maxlength="160" pattern=".*\S.*"></label>
+          <button class="button secondary" type="submit">Перейти в WhatsApp<i data-lucide="arrow-up-right"></i></button>
+        </form>
+      </div>
+    </section>
     </div>
-  </section>
-
-  <!-- Что я делаю -->
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section__head reveal">
-        <p class="kicker">Что я делаю</p>
-        <h2 class="section__title">Сайт под ключ — от идеи до запуска</h2>
-        <p class="section__sub">Беру проект целиком: дизайн, код, домен и хостинг. Вы получаете готовый работающий сайт.</p>
-      </div>
-      <div class="grid grid--3">
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg></div>
-          <h3>Дизайн и вёрстка</h3>
-          <p>Аккуратный современный интерфейс и чистый код — без конструкторов и шаблонов.</p>
-        </article>
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
-          <h3>Адаптивность</h3>
-          <p>Сайт одинаково хорошо выглядит на телефоне, планшете и большом мониторе.</p>
-        </article>
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
-          <h3>Скорость</h3>
-          <p>Оптимизирую изображения и код, чтобы страницы открывались мгновенно.</p>
-        </article>
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-          <h3>SEO-основа</h3>
-          <p>Семантическая разметка, мета-теги и базовая оптимизация для поиска.</p>
-        </article>
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
-          <h3>Запуск под ключ</h3>
-          <p>Помогу с текстами и картинками, перенесу на хостинг и подключу домен.</p>
-        </article>
-        <article class="card reveal">
-          <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
-          <h3>Поддержка после сдачи</h3>
-          <p>Два круга правок входят в стоимость, дальше — по договорённости.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Цены -->
-  <section class="section" id="pricing">
-    <div class="container">
-      <div class="section__head reveal">
-        <p class="kicker">Цены</p>
-        <h2 class="section__title">Понятные цены, без звёздочек</h2>
-        <p class="section__sub">Стоимость фиксируется до начала работы — она не вырастет в процессе.</p>
-      </div>
-
-      <div class="pricing__note reveal">💰 Все цены — разовая оплата. Без ежемесячной абонентской платы.</div>
-
-      <div class="grid grid--3 grid--pricing">
-        <article class="price reveal">
-          <div class="price__top"><h3>Лендинг</h3><p>Одна продающая страница</p></div>
-          <div class="price__value">7 000 ₽</div>
-          <div class="price__meta">Срок: 1–2 дня</div>
-          <ul class="price__list">
-            <li>Уникальный дизайн</li>
-            <li>Адаптив под все экраны</li>
-            <li>Форма заявки или кнопка мессенджера</li>
-            <li>Базовая SEO-настройка</li>
-          </ul>
-          <a class="btn btn--ghost btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-
-        <article class="price reveal">
-          <div class="price__top"><h3>Сайт-визитка</h3><p>Мини-сайт о вас или компании</p></div>
-          <div class="price__value">7 000 ₽</div>
-          <div class="price__meta">Срок: 2–3 дня</div>
-          <ul class="price__list">
-            <li>Страница с услугами и контактами</li>
-            <li>Карта и кнопки связи</li>
-            <li>Адаптивный дизайн</li>
-            <li>Базовая SEO-настройка</li>
-          </ul>
-          <a class="btn btn--ghost btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-
-        <article class="price price--featured reveal">
-          <div class="price__flag">Выбирают чаще</div>
-          <div class="price__top"><h3>Многостраничный сайт</h3><p>До 5 связанных страниц</p></div>
-          <div class="price__value">10 000 ₽</div>
-          <div class="price__meta">Срок: 5–7 дней</div>
-          <ul class="price__list">
-            <li>Дизайн каждой страницы</li>
-            <li>Меню и навигация</li>
-            <li>Формы и кнопки мессенджеров</li>
-            <li>SEO-настройка</li>
-          </ul>
-          <a class="btn btn--accent btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-
-        <article class="price reveal">
-          <div class="price__top"><h3>Портфолио</h3><p>Личное или студийное</p></div>
-          <div class="price__value">7 000 ₽</div>
-          <div class="price__meta">Срок: 4–6 дней</div>
-          <ul class="price__list">
-            <li>Витрина проектов</li>
-            <li>Анимации при скролле</li>
-            <li>Адаптивный дизайн</li>
-            <li>Базовая SEO-настройка</li>
-          </ul>
-          <a class="btn btn--ghost btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-
-        <article class="price reveal">
-          <div class="price__top"><h3>Интернет-магазин</h3><p>Каталог и приём заказов</p></div>
-          <div class="price__value">10 000 ₽</div>
-          <div class="price__meta">Срок: 7–14 дней</div>
-          <ul class="price__list">
-            <li>Каталог с карточками товаров</li>
-            <li>Корзина и оформление заказа</li>
-            <li>Уведомление о заказе в мессенджер</li>
-            <li>SEO-настройка</li>
-          </ul>
-          <a class="btn btn--ghost btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-
-        <article class="price reveal">
-          <div class="price__top"><h3>Корпоративный сайт</h3><p>Лицо компании онлайн</p></div>
-          <div class="price__value">10 000 ₽</div>
-          <div class="price__meta">Срок: 7–14 дней</div>
-          <ul class="price__list">
-            <li>Структура под услуги и команду</li>
-            <li>Блог или новости</li>
-            <li>Формы заявок</li>
-            <li>SEO-настройка</li>
-          </ul>
-          <a class="btn btn--ghost btn--block" href="https://wa.me/79841231268" target="_blank" rel="noopener">Заказать</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section" id="faq">
-    <div class="container container--narrow">
-      <div class="section__head reveal">
-        <p class="kicker">FAQ</p>
-        <h2 class="section__title">Частые вопросы</h2>
-      </div>
-
-      <div class="faq reveal">
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Сколько времени занимает разработка?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>От 1–2 дней для лендинга до 7–14 дней для магазина или корпоративного сайта. Точный срок назову после обсуждения задачи.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Что входит в стоимость?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Дизайн, вёрстка, адаптив под все устройства, базовая SEO-настройка и помощь с подключением домена и хостинга. Всё фиксируется до начала работы.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Правда, что нет абонентской платы?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Да. Вы платите один раз за разработку — дальше сайт ваш, без обязательных ежемесячных платежей студии.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Когда происходит оплата?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Только после того, как сайт полностью готов и вы его одобрили. Сначала смотрите на готовый результат — потом платите.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Можно ли вносить правки после сдачи?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Да, в стоимость входят два круга правок. Дальше — по договорённости, недорого.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Нужны ли мне домен и хостинг?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Нет, помогу подобрать и подключу сам. Расходы на домен и хостинг оплачиваются напрямую регистратору — это примерно 1–2 тыс. ₽ в год.</p></div>
-        </div>
-        <div class="faq__item">
-          <button class="faq__q" aria-expanded="false">Как начать работу?<span class="faq__icon" aria-hidden="true"></span></button>
-          <div class="faq__a"><p>Напишите в WhatsApp — обсудим задачу, я предложу решение и назову точную цену и срок.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Контакт -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="cta reveal">
-        <h2 class="cta__title">Обсудим ваш проект?</h2>
-        <p class="cta__text">Расскажите в паре предложений, какой сайт нужен, — назову точную цену и срок в течение дня.</p>
-        <div class="cta__actions">
-          <a class="btn btn--accent btn--lg" href="https://wa.me/79841231268" target="_blank" rel="noopener">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.2-1.8-1.3-.9.5c-.9-.4-1.6-1.1-2-2l.5-.9-1.3-1.8L9 9.5z" fill="currentColor" stroke="none"/></svg>
-            Написать в WhatsApp
-          </a>
-          <a class="cta__phone" href="tel:+79841231268">+7 984 123-12-68</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="container footer__inner">
-    <a href="#hero" class="logo logo--sm">Web<span>Vibe</span></a>
-    <p class="footer__note">Разработка сайтов под ключ</p>
-    <p class="footer__copy">© <span data-year></span> WebVibe</p>
-  </div>
-</footer>
-
-<script src="js/script.js"></script>
+  </main>
+  <footer class="wrap"><a class="logo" href="#heroZoomWrapper">WebVibe<span>.</span></a><a href="#heroZoomWrapper">Наверх<i data-lucide="arrow-up"></i></a></footer>
 </body>
 </html>
