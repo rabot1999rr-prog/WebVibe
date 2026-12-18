@@ -97,6 +97,14 @@ article,.hosting,form{background:linear-gradient(130deg,#ffffff03,transparent),v
 .meta svg,.hosting svg{width:32px;height:32px;color:#559cff;stroke-width:1.55}
 .block p,li{color:#9fa6b3;font-size:clamp(15px,1.14vw,18px);line-height:1.65}
 .block p{margin-top:12px}
+/* Portfolio */
+.projects article{display:flex;flex-direction:column;min-width:0;padding:clamp(16px,1.5vw,24px)}
+.project-preview{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;background:var(--surface);border:var(--line);border-radius:10px;overflow:hidden;margin-bottom:22px;padding-top:8px}
+.project-preview::before{content:'';width:6px;height:6px;border-radius:50%;background:#747c8c;box-shadow:11px 0 #555d6b,22px 0 #393f4b;margin-left:13px}
+.project-preview span{font-size:12px;font-weight:600;line-height:1.6;color:#c1d9ff;background:#2f6edb26;border:1px solid #2f6edb55;border-radius:20px;padding:1px 10px;margin-right:8px}
+.project-preview img{grid-column:1/-1;width:100%;height:auto}
+.projects p{margin:10px 0 24px}
+.projects .button{margin-top:auto;padding-inline:10px}
 .plans article{display:flex;flex-direction:column}
 .plans h3{display:flex;justify-content:space-between;align-items:center;font-size:clamp(23px,1.8vw,30px)}
 .popular{background:linear-gradient(150deg,#143060,#10182a 50%,var(--panel));border-color:#337ef5;box-shadow:inset 0 1px #ffffff26,0 0 40px #155add26}
@@ -130,6 +138,7 @@ footer{justify-content:space-between;height:110px}
 footer a:last-child{gap:10px;color:#b8beca}
 @media(max-width:1140px){
   .wrap{width:91%}
+  nav{gap:16px}
   .actions{gap:10px}
   .actions a,.plans a{padding-inline:16px;font-size:14px;gap:8px}
   .intro p{max-width:96%}
@@ -150,7 +159,7 @@ footer a:last-child{gap:10px;color:#b8beca}
   .actions a{padding-inline:12px;font-size:13px;min-height:48px;gap:6px}
   .actions svg{width:17px}
   .switcher button{padding:0 14px;font-size:13px}
-  .services{grid-template-columns:repeat(2,1fr)}
+  .services,.projects{grid-template-columns:repeat(2,1fr)}
   .plans{grid-template-columns:1fr}
   .contact .wrap{gap:24px;grid-template-columns:1fr 1fr}
 }
